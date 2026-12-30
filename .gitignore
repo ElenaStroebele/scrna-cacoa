@@ -53,3 +53,18 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# R and RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Local test data and results
+test_data/
+test_output/
+
+# Local benchmark files
+*.rds
+*.Rds
